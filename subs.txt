@@ -1,0 +1,1 @@
+vless://5e5f5d5a-5f5e-4b5d-9f5e-5d5a5f5e5d5a@104.31.16.26:443?security=reality&sni=www.microsoft.com&fp=chrome&pbk=2_9KX9oKXzKXzKXzKXzKXzKXzKXzKXzKXw&sid=686f776c657473&flow=xtls-rprx-vision&type=tcp&headerType=none#Grok-Free-2026
